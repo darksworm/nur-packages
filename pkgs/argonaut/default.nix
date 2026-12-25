@@ -9,22 +9,22 @@
 let
   inherit (stdenvNoCC.hostPlatform) system;
   shaMap = {
-    x86_64-linux = "10xsv87411wh29x12h1r3vrj71j6i7lmvh2nl7gbw19lh8yanxwv";
-    aarch64-linux = "07qxn75fp4q4gzwwm3sq4yjzdvagwak6cqfh8k9gvxxvn4blq2zi";
-    x86_64-darwin = "1qrh150djb7zrn2cl2mkria8n7n0cxagl4wg3r5185w2zrl5lf7s";
-    aarch64-darwin = "11lzjnj46j2fikyps02gf1r2mxykr8vij4rvng2cy0lpbp5fy16l";
+    x86_64-linux = "094d7vfmncp1d3rdv2mk0lkkkg6xz5nibc03jnzpsmz5sm89zkjn";
+    aarch64-linux = "1dlxys8d01cpzb4ad4y80403k3kiagblf5krfz7ibmnpp5bnrji5";
+    x86_64-darwin = "0c096456dashzx4rdnp6hfh3n1q1wr9fd3fx9pkw2iq3wi17pnds";
+    aarch64-darwin = "03z7l1pv4gilynnmzrg2wnkpmd8b46j6kga2fbgxd0q4ch598rgz";
   };
 
   urlMap = {
-    x86_64-linux = "https://github.com/darksworm/argonaut/releases/download/v2.20.1/argonaut-2.20.1-linux-amd64.tar.gz";
-    aarch64-linux = "https://github.com/darksworm/argonaut/releases/download/v2.20.1/argonaut-2.20.1-linux-arm64.tar.gz";
-    x86_64-darwin = "https://github.com/darksworm/argonaut/releases/download/v2.20.1/argonaut-2.20.1-darwin-amd64.tar.gz";
-    aarch64-darwin = "https://github.com/darksworm/argonaut/releases/download/v2.20.1/argonaut-2.20.1-darwin-arm64.tar.gz";
+    x86_64-linux = "https://github.com/darksworm/argonaut/releases/download/v2.21.0/argonaut-2.21.0-linux-amd64.tar.gz";
+    aarch64-linux = "https://github.com/darksworm/argonaut/releases/download/v2.21.0/argonaut-2.21.0-linux-arm64.tar.gz";
+    x86_64-darwin = "https://github.com/darksworm/argonaut/releases/download/v2.21.0/argonaut-2.21.0-darwin-amd64.tar.gz";
+    aarch64-darwin = "https://github.com/darksworm/argonaut/releases/download/v2.21.0/argonaut-2.21.0-darwin-arm64.tar.gz";
   };
 in
 stdenvNoCC.mkDerivation {
   pname = "argonaut";
-  version = "2.20.1";
+  version = "2.21.0";
   src = fetchurl {
     url = urlMap.${system};
     sha256 = shaMap.${system};
